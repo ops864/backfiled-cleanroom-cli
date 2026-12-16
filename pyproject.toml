@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "backfiled-cleanroom"
+version = "0.1.0"
+description = "Zero-upload local enterprise archive pseudonymizer, Spirit-Airlines HR/vendor-IP quarantine engine, anti-padding integrity verifier, and multi-harness verifiable RL packager (Harbor, Prime verifiers, Inspect AI)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+  {name = "Backfiled Engineering", email = "engineering@backfiled.com"}
+]
+keywords = [
+  "pii-redaction",
+  "pseudonymization",
+  "hmac",
+  "reinforcement-learning",
+  "rl-environments",
+  "harbor",
+  "inspect-ai",
+  "verifiers",
+  "data-cleanroom",
+  "deduplication"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Legal Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+backfiled-cleanroom = "backfiled_cleanroom.cli:main"
+
+[project.urls]
+Homepage = "https://backfiled.com"
+Repository = "https://github.com/ops864/backfiled-cleanroom-cli"
+Documentation = "https://backfiled.com/security/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"

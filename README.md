@@ -37,3 +37,12 @@ backfiled-cleanroom package-rl ./clean_archive --out ./rl_bundle --vertical cons
 ## License
 
 MIT License.
+
+## Live Exchange Tools & Official MCP Server (`com.backfiled/backfiled-mcp`)
+
+- **30-Second Archive Payout Calculator (0 files uploaded):** https://backfiled.com/calculator/
+- **Browser Zero-Upload Redactor Sandbox (WebCrypto, 0 bytes sent):** https://backfiled.com/redactor/
+- **AI Lab & RLVR Buyers Desk (Harbor / Prime verifiers / Inspect AI / Cascade RL):** https://backfiled.com/buyers/
+- **Section 363 & M&A Partner Referral Calculator (20% split):** https://backfiled.com/partners/
+- **Ungated Streamable HTTP MCP Endpoint (12 tools, Official MCP Registry `com.backfiled/backfiled-mcp`):** `https://backfiled.com/mcp`
+- **Machine-Readable Docs:** https://backfiled.com/llms.txt | https://backfiled.com/.well-known/mcp.json
